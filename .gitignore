@@ -1,0 +1,9 @@
+*.keras
+*.h5
+*.ckpt
+__pycache__/
+venv/
+*.pyc
+.DS_Store
+data/
+test_images/
